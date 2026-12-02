@@ -1,0 +1,27 @@
+{
+  "manifestVersion": "1.0.0",
+  "providerId": "io.github.xiaoliangwang2026.dsh-catalog",
+  "name": "DSH 插件目录（npm 镜像 · jsDelivr）",
+  "description": "静态标准源：条目来自 npm registry 公共元数据中的 DeepSeek Harness 插件，经 jsDelivr 分发，可在受限网络下访问。",
+  "homepage": "https://github.com/xiaoliangwang2026/dsh-plugin-catalog",
+  "attribution": {
+    "name": "xiaoliangwang2026",
+    "url": "https://github.com/xiaoliangwang2026",
+    "notice": "目录条目来自 npm registry 公共元数据；插件版权归各自作者所有。"
+  },
+  "transport": {
+    "kind": "https-json",
+    "endpoint": "https://cdn.jsdelivr.net/gh/xiaoliangwang2026/dsh-plugin-catalog@main/v1/plugins",
+    "method": "GET"
+  },
+  "query": {
+    "supported": [
+      "q",
+      "category",
+      "limit"
+    ],
+    "defaultLimit": 100,
+    "maxLimit": 100,
+    "sorts": []
+  }
+}
